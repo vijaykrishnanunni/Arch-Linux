@@ -1,4 +1,4 @@
-# Vim Cheat Sheet
+# Vim
 
 ## Basic Vim Commands
 
